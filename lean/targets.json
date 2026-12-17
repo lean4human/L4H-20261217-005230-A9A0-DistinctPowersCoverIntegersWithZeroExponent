@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005230-A9A0-DistinctPowersCoverIntegersWithZeroExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f64816bc3f3197161481f90fe46bcc2dcdbdfc4ec622196d73bc4476e7b81695",
+      "source": {
+        "revision": "6146e93831c1adbba1d39525a23bb44d6f54b9cf",
+        "path": "README.md",
+        "sha256": "8b5bf5bf2bff7f8edda2d9dcf88a7690074edbe84f065720d74a0ce89c9d504b",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, Problem 124, first question, beginning “For any” and ending at the first question mark.",
+        "prior_credit": "The index attributes the original question to Erdős. Boris Alexeev reported the affirmative Lean proof obtained with Harmonic Aristotle."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $3\\le d_1<\\cdots<d_r$ be integers such that\n\n$$\\sum_{i=1}^{r}\\frac{1}{d_i-1}\\ge 1.$$\n\nIs every sufficiently large integer $n$ expressible using finite sets of exponents $E_i\\subseteq\\mathbb{Z}_{\\ge 0}$, one for each base, in the following form?\n\n$$n=\\sum_{i=1}^{r}\\sum_{j\\in E_i} d_i^j$$",
+          "title": "Erdős Problem 124 on covering large integers with distinct powers allowing exponent zero",
+          "value": "The target makes the unit term selectable for each base and fixes the finite-sum meaning of the exponent-zero question."
+        },
+        "zh": {
+          "statement": "设整数 $3\\le d_1<\\cdots<d_r$ 满足\n\n$$\\sum_{i=1}^{r}\\frac{1}{d_i-1}\\ge 1.$$\n\n是否每个充分大的整数 $n$ 都能由各底数对应的一组有限指数集 $E_i\\subseteq\\mathbb{Z}_{\\ge 0}$ 表示为下式？\n\n$$n=\\sum_{i=1}^{r}\\sum_{j\\in E_i} d_i^j$$",
+          "title": "Erdős 第 124 题：允许零指数时用不同底数的幂之和覆盖大整数",
+          "value": "明确每个底数都可选取单位项，并固定零指数问题中有限和的含义。"
+        }
+      }
+    }
+  }
 }
